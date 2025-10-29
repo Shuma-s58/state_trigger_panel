@@ -1,0 +1,7 @@
+<library path="state_trigger_panel">
+  <class type="state_trigger_panel::StateTriggerPanel" base_class_type="rviz_common::Panel">
+    <description>
+      Panel for triggering navigation states
+    </description>
+  </class>
+</library>
