@@ -10,6 +10,7 @@ find_package(rclcpp REQUIRED)
 find_package(rviz_common REQUIRED)
 find_package(pluginlib REQUIRED)
 find_package(std_msgs REQUIRED)
+find_package(std_srvs REQUIRED)
 find_package(Qt5 REQUIRED COMPONENTS Widgets)
 
 set(CMAKE_AUTOMOC ON)
@@ -41,6 +42,7 @@ ament_target_dependencies(${PROJECT_NAME}
   rviz_common
   pluginlib
   std_msgs
+  std_srvs
 )
 
 target_link_libraries(${PROJECT_NAME}
